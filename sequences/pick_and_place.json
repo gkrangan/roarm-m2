@@ -1,0 +1,14 @@
+{
+  "name": "pick_and_place",
+  "description": "Pick an object at position A and place it at position B",
+  "steps": [
+    {"T": 131, "_delay": 1.0},
+    {"T": 1041, "x": 200, "y": 0, "z": 200, "t": 0, "spd": 600, "acc": 10, "_delay": 1.5},
+    {"T": 1041, "x": 200, "y": 0, "z": 50,  "t": 0, "spd": 400, "acc": 5,  "_delay": 1.2},
+    {"T": 1041, "x": 200, "y": 0, "z": 200, "t": 0, "spd": 400, "acc": 5,  "_delay": 1.5},
+    {"T": 1041, "x": -200,"y": 0, "z": 200, "t": 0, "spd": 600, "acc": 10, "_delay": 1.5},
+    {"T": 1041, "x": -200,"y": 0, "z": 50,  "t": 0, "spd": 400, "acc": 5,  "_delay": 1.2},
+    {"T": 1041, "x": -200,"y": 0, "z": 200, "t": 0, "spd": 400, "acc": 5,  "_delay": 1.0},
+    {"T": 131, "_delay": 1.0}
+  ]
+}

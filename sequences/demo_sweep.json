@@ -1,0 +1,28 @@
+{
+  "name": "demo_sweep",
+  "description": "Slow 180\u00b0 base sweep",
+  "steps": [
+    {
+      "T": 131,
+      "_delay": 1.0
+    },
+    {
+      "T": 121,
+      "joint": 1,
+      "angle": -90,
+      "spd": 400,
+      "_delay": 3.0
+    },
+    {
+      "T": 121,
+      "joint": 1,
+      "angle": 90,
+      "spd": 400,
+      "_delay": 3.0
+    },
+    {
+      "T": 131,
+      "_delay": 1.0
+    }
+  ]
+}
